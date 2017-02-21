@@ -11,3 +11,13 @@ Useful tutorials:
 Blender developer overview of cycles normal baking:
 
 https://www.youtube.com/watch?v=jOMnNb82DRI
+
+Game asset baking tutorials:
+
+https://www.youtube.com/watch?v=wHmw783xreY
+
+Baking tools:
+
+http://awesomebump.besaba.com/
+
+http://www.xnormal.net/Downloads.aspx (Windows only)
