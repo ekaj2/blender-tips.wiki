@@ -21,3 +21,10 @@ Baking tools:
 http://awesomebump.besaba.com/
 
 http://www.xnormal.net/Downloads.aspx (Windows only)
+
+Baking curvature/edge map with AO bake output:
+
+* invert the normals to bake AO into the hard edges instead of the crevices
+* combine both bakes (inverted, not-inverted) as black and white with gray as the middle value
+
+https://www.youtube.com/watch?v=RhMEBKuPYXY&feature=youtu.be
